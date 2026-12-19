@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T05:51:07.531Z",
+  "checkedAt": "2026-12-19T05:43:10.678Z",
   "complete": true,
   "records": 1168,
   "changed": 0,
@@ -10,8 +10,8 @@
       "attempt": "May 2026",
       "url": "https://boslive.icai.org/assets/BOS_Study_Material_applicable_for_May_2026_Examination.pdf",
       "sha256": "05429b010207aab0d18c939d4a8ca44661bd382ef391a1e5166c72fa983e336c",
-      "verifiedAt": "2026-12-18T05:47:18.605762+00:00",
-      "transport": "direct",
+      "verifiedAt": "2026-12-19T05:37:33.921584+00:00",
+      "transport": "cloudflare-relay",
       "verifiedFacts": {
         "ibsDigests": [
           "July 2024",
@@ -26,8 +26,8 @@
       "attempt": "Nov 2026",
       "url": "https://boslive.icai.org/assets/BOS_Study_Material_applicable_for_Final_Course_November_2026_Examination.pdf",
       "sha256": "a64cdd1b70dde46a8075547fc7e1b9e45e56c7e1c0bcb2ecde9351ae7ee7ba47",
-      "verifiedAt": "2026-12-18T05:47:20.005604+00:00",
-      "transport": "direct",
+      "verifiedAt": "2026-12-19T05:37:36.163591+00:00",
+      "transport": "cloudflare-relay",
       "verifiedFacts": {
         "ibsDigests": [
           "July 2024",
@@ -39,5 +39,5 @@
       }
     }
   ],
-  "runUrl": "https://github.com/arpitagarwala/ca/actions/runs/50234739409"
+  "runUrl": "https://github.com/arpitagarwala/ca/actions/runs/50449774162"
 }
